@@ -20,8 +20,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="id" className={jakarta.variable}>
       <body>
+        <link rel="preload" as="image" href="/hero/sv-phone.webp" />
         {children}
-        <Script src="/solviorateknologi.js?v=4" strategy="afterInteractive" />
+        <Script src="/solviorateknologi.js?v=5" strategy="afterInteractive" />
       </body>
     </html>
   );
